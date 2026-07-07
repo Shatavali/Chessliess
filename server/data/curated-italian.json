@@ -1,0 +1,218 @@
+{
+  "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq -": {
+    "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R b KQkq - 3 3",
+    "openingName": "Italian Game",
+    "variation": "Main Tabiya",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+    "whitePlans": {
+      "positional": "Wait for Black to commit, then build a full centre with c3 and d4.",
+      "tactical": "Bc4 already eyes the weak f7 square — stay alert for early tactics if Black is careless."
+    },
+    "blackPlans": {
+      "positional": "Choose between 3...Bc5 (Giuoco Piano, classical) or 3...Nf6 (Two Knights, more forcing).",
+      "tactical": "3...Nf6 invites sharper theory (4.Ng5!?); 3...Bc5 keeps things more strategic."
+    },
+    "keyIdeas": [
+      "Bc4 targets the weak f7 square from move one",
+      "This is the real branch point of the whole Italian Game",
+      "White usually follows up with c3 and d4 to build a full centre"
+    ],
+    "practicalTips": [
+      "Know both main Black replies (Bc5 and Nf6) — you will face both at 2000+ level",
+      "Don't rush 4.b4 (Evans Gambit) unless you've studied the resulting theory"
+    ],
+    "commonMistakes": [
+      "Playing an early d4 without c3 support, walking into ...Nxd4 tricks",
+      "Chasing f7 tactics while ignoring king safety"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "openingName": "Italian Game",
+    "variation": "Giuoco Piano",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5",
+    "whitePlans": {
+      "positional": "Build the centre with c3 and d4; retreat the bishop to b3 if attacked by ...Na5 or ...b5 ideas.",
+      "tactical": "Look for a well-timed d4 break, and watch for f7 tactics if Black delays castling."
+    },
+    "blackPlans": {
+      "positional": "Mirror with ...Nf6 and ...d6, keeping a solid, symmetric structure.",
+      "tactical": "Consider ...Qe7 or an early ...f5 break if White is slow."
+    },
+    "keyIdeas": [
+      "Symmetrical bishop development creates classical central tension",
+      "The fight over c3/d4 vs ...Nf6/d5 defines the early middlegame",
+      "Early castling is normally correct for both sides"
+    ],
+    "practicalTips": [
+      "Learn the Giuoco Pianissimo (4.c3 Nf6 5.d3) as a low-theory, strategically rich choice",
+      "The sharper 4.c3 Nf6 5.d4 main line rewards concrete preparation"
+    ],
+    "commonMistakes": [
+      "Pushing d4 before completing development, allowing ...Ng4 tricks",
+      "Trading the light-squared bishop too early, losing attacking chances vs f7"
+    ]
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq -": {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+    "openingName": "Italian Game",
+    "variation": "Two Knights Defense",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6",
+    "whitePlans": {
+      "positional": "Play the quiet 4.d3, aiming for a slow Italian-style buildup.",
+      "tactical": "Play 4.Ng5, attacking f7 directly and inviting sharp Fried Liver-style complications."
+    },
+    "blackPlans": {
+      "positional": "Meet 4.d3 with ...Bc5 or ...Be7 and a flexible, solid setup.",
+      "tactical": "Meet 4.Ng5 with 4...d5 and know the resulting theory precisely."
+    },
+    "keyIdeas": [
+      "4.Ng5 is objectively critical and forces both sides into concrete, well-known theory",
+      "4.d3 avoids all forcing lines for a normal strategic game",
+      "The f7 knight sacrifice ideas are a real practical weapon at club level"
+    ],
+    "practicalTips": [
+      "If you play 4.Ng5, know the main line to move 10-12 — half-knowledge is dangerous",
+      "If you'd rather avoid memorization, 4.d3 keeps things simple and still pleasant"
+    ],
+    "commonMistakes": [
+      "Playing 4.Ng5 without knowing the follow-up and losing the initiative to accurate defense",
+      "Grabbing e4 with an unprepared ...Nxe4, walking into forced tactics"
+    ]
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq -": {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2PP1N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+    "openingName": "Italian Game",
+    "variation": "Giuoco Pianissimo",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d3",
+    "whitePlans": {
+      "positional": "Slow manoeuvring with Nbd2-f1-g3, O-O, and a well-timed d4 break.",
+      "tactical": "Expand on the kingside with Nf1-g3-f5/h5 once fully developed."
+    },
+    "blackPlans": {
+      "positional": "Mirror with ...d6, ...O-O, ...Re8, and reroute the bishop with ...a5-a6-Ba7 if needed.",
+      "tactical": "Look for ...Nd4 jumps exploiting the c3 commitment, or queenside space with ...a5-a4."
+    },
+    "keyIdeas": [
+      "A strategic, low-theory battle — understanding plans matters more than memorizing lines",
+      "Piece manoeuvring (Nf1-g3, Bc4-b3-c2, ...Ba7) defines the middlegame",
+      "Both sides fight over the key d4/d5 squares"
+    ],
+    "practicalTips": [
+      "A great choice against opponents who want to avoid theory — you can outplay them positionally",
+      "Study a few classical Giuoco Pianissimo games to absorb the typical plans"
+    ],
+    "commonMistakes": [
+      "Playing d4 too early without full development, allowing ...Nxd4 tactics",
+      "Passive play with no clear plan — this variation rewards active piece placement"
+    ]
+  },
+  "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq -": {
+    "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2BPP3/2P2N2/PP3PPP/RNBQK2R b KQkq - 0 5",
+    "openingName": "Italian Game",
+    "variation": "Giuoco Piano, Main Line",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.c3 Nf6 5.d4",
+    "whitePlans": {
+      "positional": "After ...exd4 cxd4, accept an isolated d-pawn structure with active piece play as compensation.",
+      "tactical": "The Møller Attack (5...exd4 6.cxd4 Bb4+ 7.Nc3 Nxe4 8.O-O) leads to sharp, forcing sequences."
+    },
+    "blackPlans": {
+      "positional": "Target the IQP with pieces and aim to trade into a favourable endgame.",
+      "tactical": "The Møller Defense requires precise, memorized moves to equalize safely."
+    },
+    "keyIdeas": [
+      "The most theoretical branch of the whole Italian Game",
+      "White gets an isolated d-pawn but strong development and central control",
+      "Black's best path (Møller Defense) needs accurate, concrete knowledge"
+    ],
+    "practicalTips": [
+      "Only enter this if willing to study concrete theory to at least move 15",
+      "If you forget the exact line, a calmer retreat with ...Bb6 is a safer practical choice"
+    ],
+    "commonMistakes": [
+      "Grabbing the e4 pawn without knowing the follow-up tactics",
+      "White forgetting the piece-sacrifice ideas that justify the IQP"
+    ]
+  },
+  "r1bqk1nr/pppp1ppp/2n5/2b1p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R b KQkq -": {
+    "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p3/1PB1P3/5N2/P1PP1PPP/RNBQK2R b KQkq - 0 4",
+    "openingName": "Italian Game",
+    "variation": "Evans Gambit",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Bc5 4.b4",
+    "whitePlans": {
+      "positional": "Gain a full centre with c3 and d4 while the bishop retreats, using the tempo for rapid development.",
+      "tactical": "Aim for quick attacking chances if Black accepts the pawn and delays development."
+    },
+    "blackPlans": {
+      "positional": "Accept with 4...Bxb4 and return the pawn later for a comfortable game, or decline with 4...Bb6.",
+      "tactical": "Hold the extra pawn with precise defense in the main accepted lines."
+    },
+    "keyIdeas": [
+      "A genuine gambit — White sacrifices a pawn for development and attacking chances",
+      "The main tabiya after 4...Bxb4 5.c3 Ba5 6.d4 is heavily analyzed",
+      "Declining with 4...Bb6 is a safe, modern practical choice for Black"
+    ],
+    "practicalTips": [
+      "A strong surprise weapon — many opponents don't know current theory here",
+      "If unprepared as Black, declining with ...Bb6 avoids forced lines entirely"
+    ],
+    "commonMistakes": [
+      "Playing the gambit with no follow-up plan after Black returns the pawn",
+      "Black holding the extra pawn too greedily while falling badly behind in development"
+    ]
+  },
+  "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq -": {
+    "fen": "r1bqkb1r/ppp2ppp/2n5/3np1N1/2B5/8/PPPP1PPP/RNBQK2R w KQkq - 0 6",
+    "openingName": "Italian Game",
+    "variation": "Two Knights Defense, Fried Liver Tabiya",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.Ng5 d5 5.exd5 Nxd5",
+    "whitePlans": {
+      "tactical": "6.Nxf7!? sacrifices a knight to expose the king and regain material with a strong attack.",
+      "positional": "6.d4 avoids the sacrifice for a calmer, still pleasant, central approach."
+    },
+    "blackPlans": {
+      "tactical": "After 6.Nxf7 Kxf7 7.Qf3+, Black must know the precise 7...Ke6 defense — this is forced theory.",
+      "positional": "5...Na5 instead (Polerio Defense) sidesteps the sharpest tactics entirely."
+    },
+    "keyIdeas": [
+      "One of the most concretely analyzed tabiyas in all of chess opening theory",
+      "6.Nxf7 leads to forced, roughly balanced complications requiring exact knowledge",
+      "5...Na5 (Polerio) is the modern main line, avoiding the sharpest Fried Liver tactics"
+    ],
+    "practicalTips": [
+      "Do not play 6.Nxf7 without having studied the forced line to at least move 12-15",
+      "As Black, 5...Na5 is the more reliable practical choice if you avoid memorizing forced king walks"
+    ],
+    "commonMistakes": [
+      "Playing 6.Nxf7 on instinct without knowing the follow-up — it's fine only with precise play",
+      "Black playing an imprecise king move (e.g. 7...Kf8) that hands White a lasting initiative"
+    ]
+  },
+  "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq -": {
+    "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p3/2B1P3/3P1N2/PPP2PPP/RNBQK2R b KQkq - 0 4",
+    "openingName": "Italian Game",
+    "variation": "Two Knights Defense, Quiet Line",
+    "movePath": "1.e4 e5 2.Nf3 Nc6 3.Bc4 Nf6 4.d3",
+    "whitePlans": {
+      "positional": "Transpose into typical Italian structures with c3, Nbd2-f1-g3, and O-O, sidestepping all Ng5 theory.",
+      "tactical": "Look for similar kingside expansion ideas (Nf1-g3-f5) once fully developed."
+    },
+    "blackPlans": {
+      "positional": "Develop naturally with ...Bc5 or ...Be7, ...d6, and ...O-O for a balanced middlegame.",
+      "tactical": "Consider a central ...d5 break once development is complete."
+    },
+    "keyIdeas": [
+      "Sidesteps all the sharp Ng5 theory entirely",
+      "Often transposes into Giuoco Piano-style structures with move orders reversed",
+      "A strong practical choice for players who prefer understanding over memorization"
+    ],
+    "practicalTips": [
+      "Good repertoire choice if you don't want to study Fried Liver theory in depth",
+      "Games here are typically decided by plans and technique rather than opening prep"
+    ],
+    "commonMistakes": [
+      "Playing too passively and allowing Black easy equality",
+      "Missing a timely d4 break when the position calls for central action"
+    ]
+  }
+}
